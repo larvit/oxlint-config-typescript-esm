@@ -10,7 +10,7 @@
     "test": "node --test test/*.test.js"
   },
   "dependencies": {
-    "@stylistic/eslint-plugin": "5.10.0",
+    "@stylistic/eslint-plugin": "6.1.0",
     "eslint-plugin-perfectionist": "5.14.0",
     "eslint-plugin-simple-import-sort": "13.0.0"
   },
