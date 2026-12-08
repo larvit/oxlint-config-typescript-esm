@@ -2,5 +2,12 @@
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": [
     "config:recommended"
+  ],
+  "packageRules": [
+    {
+      "description": "README.md → Where it differs from the eslint config says why @stylistic stays on 5.x.",
+      "matchPackageNames": ["@stylistic/eslint-plugin"],
+      "allowedVersions": "<6"
+    }
   ]
 }
