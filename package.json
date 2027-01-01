@@ -11,7 +11,7 @@
   },
   "dependencies": {
     "@stylistic/eslint-plugin": "5.10.0",
-    "eslint-plugin-perfectionist": "5.14.0",
+    "eslint-plugin-perfectionist": "5.15.0",
     "eslint-plugin-simple-import-sort": "13.0.0"
   },
   "devDependencies": {
